@@ -20,10 +20,10 @@ PHP · MySQL · JavaScript · HTML · CSS · Git · GitHub
 - SmartShop Web App: e-commerce style web application
 - Pharmacy Management System: inventory and sales management
 - Finance Tracker: personal finance tracking application
-- Personal portfolio: https://sazzadbhuiyan.github.io/
+- Personal portfolio: https://sazzadbhuiyan15.github.io/
 
 ## Connect
 
 - LinkedIn: https://www.linkedin.com/in/sazzadbhuiyan/
-- Portfolio: https://sazzadbhuiyan.github.io/
+- Portfolio: https://sazzadbhuiyan15.github.io/
 - Email: sajjad.shishir15@gmail.com
