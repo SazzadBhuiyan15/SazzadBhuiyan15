@@ -13,6 +13,9 @@ PHP · MySQL · JavaScript · HTML · CSS · Git · GitHub
 
 ## Projects
 
+- AI Voice Evaluator Demo: speech AI evaluation demo with accuracy, fluency, naturalness and pronunciation scoring: https://github.com/SazzadBhuiyan15/ai-voice-evaluator-demo
+- B2B Lead Pipeline CRM: mini CRM for B2B business development with a kanban lead pipeline and revenue tracking: https://github.com/SazzadBhuiyan15/b2b-lead-pipeline-crm
+- Dhaka Commute Planner: Dhaka commute cost and time estimator across bus, metro, CNG and ride-share options: https://github.com/SazzadBhuiyan15/dhaka-commute-planner
 - Hotel Booking Website: full-stack PHP and MySQL booking system
 - SmartShop Web App: e-commerce style web application
 - Pharmacy Management System: inventory and sales management
