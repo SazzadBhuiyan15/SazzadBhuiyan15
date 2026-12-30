@@ -1,16 +1,26 @@
-## Hi there 👋
+# Md Sazzad Hossain Bhuiyan
 
-<!--
-**SazzadBhuiyan15/SazzadBhuiyan15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Software Engineering graduate based in Dhaka, Bangladesh, working at the intersection of software, AI evaluation and tech business development.
 
-Here are some ideas to get you started:
+- BEng in Computer Software Engineering, University of Greater Manchester (Upper Second Class 2:1, 2025), through a Pearson BTEC HND in Information Technology (Level 5) and final-year top-up
+- Speech AI Evaluation Specialist at RWS, evaluating speech AI output for accuracy, fluency and naturalness
+- Former Business Development Executive at Betopia Limited, focused on B2B client acquisition and international client communication
+- HubSpot Academy Inbound Sales Certified (2025)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+
+PHP · MySQL · JavaScript · HTML · CSS · Git · GitHub
+
+## Projects
+
+- Hotel Booking Website: full-stack PHP and MySQL booking system
+- SmartShop Web App: e-commerce style web application
+- Pharmacy Management System: inventory and sales management
+- Finance Tracker: personal finance tracking application
+- Personal portfolio: https://sazzadbhuiyan.github.io/
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/sazzadbhuiyan/
+- Portfolio: https://sazzadbhuiyan.github.io/
+- Email: sajjad.shishir15@gmail.com
